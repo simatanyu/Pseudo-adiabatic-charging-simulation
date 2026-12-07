@@ -1,0 +1,18 @@
+name, value  # This file shows the dimensions of the GCA's developed in the fawn layout (Daniel Contreras - c. 2017 or 2018?)
+gf,4.83E-06
+gb,7.75E-06
+x_GCA,3.83E-06
+supportW,3.00E-06
+supportL,2.41E-04
+Nfing,70
+fingerW,5.01E-06
+fingerL,7.65E-05
+fingerL_buffer,1.00E-05
+spineW,2.00E-05
+spineL,8.60E-04
+etch_hole_size,8.00E-06
+etch_hole_spacing,6.00E-06
+gapstopW,1.00E-05
+gapstopL_half,4.50E-05
+anchored_electrodeW,7.88E-04
+anchored_electrodeL,5.00E-05
